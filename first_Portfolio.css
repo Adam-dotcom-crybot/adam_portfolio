@@ -1,0 +1,146 @@
+/* ===== GLOBAL ===== */
+body {
+  margin: 0;
+  font-family: system-ui, sans-serif;
+  background-color: #ffffff;
+  color: rgb(0, 0, 0);
+}
+
+/* ===== HEADER ===== */
+.pro {
+  margin-left: 20px;
+}
+
+.the_buttons {
+  text-align: right;
+  margin-right: 20px;
+}
+
+.the_buttons button {
+  background: none;
+  border: none;
+  color: rgb(0, 0, 0);
+  font-size: 16px;
+  margin-left: 15px;
+  cursor: pointer;
+  transition: color 0.3s ease;
+}
+
+.the_buttons button:hover {
+  color: rgb(85, 153, 255);
+}
+
+hr {
+  margin-top: 20px;
+}
+
+/* ===== HERO ===== */
+.personal {
+  display: block;
+  margin: 40px auto;
+  height: 150px;
+  border-radius: 50%;
+  border: 3px solid white;
+}
+
+.my_name,
+.about,
+.I {
+  text-align: center;
+}
+
+/* ===== ABOUT ME ===== */
+.about_me {
+  background-color: rgb(247, 247, 247);
+  color: black;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 60px;
+  padding: 100px 80px;
+}
+
+.me {
+  margin-bottom: 20px;
+}
+
+.paragraph {
+  max-width: 500px;
+  font-size: 20px;
+  line-height: 1.6;
+}
+
+.pc {
+  height: 350px;
+  border-radius: 30px;
+}
+
+/* ===== DEV SECTION ===== */
+.dev {
+  display: flex;
+  justify-content: center;
+  align-items: stretch;
+  gap: 40px;
+  padding: 80px 40px;
+  flex-wrap: wrap;
+}
+
+/* ===== DEV CARDS ===== */
+.Development,
+.Design,
+.Performance {
+  width: 400px;
+  height: 320px;
+  padding: 30px 20px;
+  text-align: center;
+  border-radius: 30px;
+  border: 3px solid rgb(74, 152, 255);
+  background-color: rgba(255, 255, 255, 0.05);
+}
+
+/* ===== ICONS ===== */
+.image,
+.image_f,
+.image_s {
+  height: 100px;
+  margin-bottom: 20px;
+  border-radius: 100%;
+}
+
+/* ===== TEXT ===== */
+.Development h2,
+.Design h2,
+.Performance h2 {
+  margin-bottom: 15px;
+}
+
+.Development span,
+.Design span,
+.Performance span {
+  font-size: 18px;
+  line-height: 1.5;
+}
+
+.lets_see_more {
+  display: block; /* allows centering */
+  margin: 40px auto; /* center horizontally */
+  padding: 10px 20px;
+
+  background: none;
+  color: rgb(0, 0, 0);
+  font-size: 16px;
+
+  border: 2px solid rgb(0, 0, 0); /* visible border */
+  border-radius: 8px;
+
+  cursor: pointer;
+  transition:
+    color 0.3s ease,
+    border-color 0.3s ease;
+}
+
+/*  CORRECT hover */
+.lets_see_more:hover {
+  color: rgb(85, 153, 255);
+  border-color: rgb(85, 153, 255);
+}
